@@ -1,0 +1,4 @@
+pandapower>=3.0
+matplotlib
+numba
+tabulate

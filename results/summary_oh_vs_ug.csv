@@ -1,0 +1,7 @@
+,Overhead,Underground
+P loss (kW),202.7,164.6
+Q loss (kVAr),135.1,-699.0
+Vmin (pu),0.9131,0.9361
+Vmin bus,18.0,18.0
+Buses < 0.95 pu,21.0,14.0
+Source Q (MVAr),2.435,1.601

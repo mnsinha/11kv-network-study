@@ -1,0 +1,7 @@
+Case,Relay,Load (A),Is (A),TMS,Primary sens.,Backup sens.,t @ close-in 3ph (s),Margin over downstream
+OH,R1,210.4,320,0.17,4.8,1.8,0.4,0.31 s at 2.23 kA
+OH,R2,58.4,90,0.14,6.3,4.0,0.3,0.33 s at 0.82 kA
+OH,R3,21.2,35,0.05,10.3,,0.11,-
+UG,R1,191.4,290,0.2,6.3,2.3,0.46,0.32 s at 2.73 kA
+UG,R2,52.4,80,0.15,8.2,5.4,0.29,0.31 s at 1.02 kA
+UG,R3,19.0,30,0.05,14.5,,0.1,-
